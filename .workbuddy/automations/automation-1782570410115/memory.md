@@ -18,5 +18,21 @@
 - **首页更新**: 已插入文章卡片（排在第一位）
 - **Sitemap更新**: 已添加URL条目
 - **Git推送**: 本地commit成功（f6f52a9），push失败（GitHub连接超时，重试5次均失败）
-- **待处理**: 网络恢复后手动执行 `cd H:/AI工作文件夹/赚钱/ai-affiliate-site && git push origin main`
-- **在线地址**: https://sloaris1314.github.io/ai-tools-hub/articles/descript-ai-review.html
+- **推送状态**: 2026-07-09 随Lovable发布一并推送成功
+
+## 2026-07-09 12:28
+- **选择工具**: Lovable（代码辅助类，已有8篇，差异化选择）
+- **生成文章**: articles/lovable-ai-review.html（约2000字）
+- **文章标题**: 2026年Lovable深度评测：用自然语言生成完整Web应用，AI全栈开发实测
+- **分类**: 代码辅助
+- **首页更新**: 已插入文章卡片（排在第一位）
+- **Sitemap更新**: 已添加URL条目
+- **Git推送**: 成功（commit 7c26e55，一并推送了Descript文章）
+- **项目状态**: 共9篇文章，剩余可选工具6个
+## 2026-07-09 16:05 — 联盟渠道推进（最新）
+- **Dub Partners**: ✅ 登录成功（浏览器持久化 session），已浏览 Marketplace 全部 AI 分类。有 39 个 AI 项目：beehiiv、Wispr Flow、Granola、Copper、Appy.AI、Spline 等，但**无匹配已评测工具**（ChatGPT/Claude/Midjourney/Runway/Suno/Descript/Gamma/Lovable 等）。Dub 更适合作为短链接追踪工具。
+- **PartnerStack**: 待重试注册（需确认 sloaris@live.cn 状态）
+- **Jasper**: ❌ 服务器故障（"Our servers are experiencing issues"），验证码 622502 已收到但无法登录，需等服务器恢复
+- **Writesonic**: 网络不可达
+- **Copy.ai**: 网络不可达
+- **阻塞**: 联盟链接无直接匹配渠道。需探索其他方案：直接联系工具官网 Partner 页面、或通过 Impact/ShareASale 等聚合平台。

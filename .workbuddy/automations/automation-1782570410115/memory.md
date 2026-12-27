@@ -36,3 +36,13 @@
 - **Writesonic**: 网络不可达
 - **Copy.ai**: 网络不可达
 - **阻塞**: 联盟链接无直接匹配渠道。需探索其他方案：直接联系工具官网 Partner 页面、或通过 Impact/ShareASale 等聚合平台。
+
+## 2026-12-27 20:45
+- **环境恢复**: 工作区为空，通过 codeload 下载 main 分支恢复站点文件；用 SSH 密钥（git@github.com:sloaris1314/ai-tools-hub.git）重建本地 git 仓库并关联远端，设本地提交身份 Buddy AI <buddy@ai-tools-hub.com>。HTTPS clone 会因网络重置失败，SSH 稳定。
+- **选择工具**: Ideogram（图像生成类，未评测过；可选剩余 v0.dev、Leonardo AI、Stable Diffusion 3、Beautiful.ai）
+- **生成文章**: articles/ideogram-review.html（正文约1980中文字符，基于2026年12月 Ideogram 4.6 事实）
+- **文章标题**: 2026年Ideogram深度评测：AI图像生成的文字排版之王，海报与LOGO实测
+- **首页与Sitemap**: 已更新，卡片置顶
+- **Git推送**: 成功（commit 5e88317，3 files changed, 218 insertions）
+- **在线地址**: https://sloaris1314.github.io/ai-tools-hub/articles/ideogram-review.html（Pages 首次访问有短暂 CDN 缓存 404，随后 200 生效）
+- **项目状态**: 共11篇文章
